@@ -161,7 +161,7 @@ export default function Page() {
         </div>
 
         <button className="btn-primary btn-lg" style={{ background: '#dc2626' }} onClick={() => setScreen("setup")}>
-          ▶ Παίξε τώρα
+          ▶ μελινα
         </button>
 
         {hs.length > 0 && (
